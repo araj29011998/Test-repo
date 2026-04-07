@@ -1,0 +1,71 @@
+{
+  "name": "Abhishek Raj Permani",
+  "headline": "Speaker & Author | IIT | Globally Recognised Data Science Mentor",
+  "location": "India",
+  "email": "abhishekraj29011998@gmail.com",
+  "links": {
+    "linkedin": "www.linkedin.com/in/abhishek-rajpermani",
+    "instagram": "www.instagram.com/abhishekraj_ai/",
+    "topmate": "topmate.io/abhishekraj_ai",
+    "github": ""
+  },
+  "about": "I help students and professionals confidently transition into Data Science, AI, and ML Engineering roles by combining industry-backed guidance with real project-based learning.\nWith 7+ years of experience across Jaguar Land Rover, Samsung Research, and Sun King, I’ve worked on large-scale ML deployments, agentic AI workflows, classical ML pipelines, and high-impact business solutions.\nMy journey—from IIT Dhanbad (B.Tech) to IIT Patna (M.Tech, DS & AI)—has shaped my passion for teaching, mentoring, and community building. Over the years, I’ve trained 50,000+ learners, delivered talks at universities and conferences, and contributed research in transformers, recommendation systems, and predictive modeling, earning the Best Research Paper Award and Most Read Preprint on ResearchGate.\n\nAs a Career Coach & Mentor, I focus on building clarity, strong foundational understanding, and industry-ready skills through personalized guidance—helping candidates break into their first AI/ Data jobs with confidence.\nAs a Speaker, I explore themes around Data Careers, Agentic AI, Transformative Learning, and AI-for-Good.\nIf you’re a student or professional looking to learn AI, transition into a data role, or collaborate on impactful AI projects, let’s connect.",
+  "skills": [
+    "Langgraph",
+    "Transformers",
+    "Identity and Access Management (IAM)"
+  ],
+  "experience": [
+    {
+      "title": "Senior Machine Learning Engineer (Manager)",
+      "company": "Sun King",
+      "dates": "April 2025 - Present",
+      "bullets": []
+    },
+    {
+      "title": "Mentor",
+      "company": "topmate.io",
+      "dates": "January 2018 - Present",
+      "bullets": [
+        "Currently in Top 0.1% of all Data Science Mentors across globe.",
+        "Mentored more than 50,000 people.",
+        "Featured by Topmate on Time Square in 2025"
+      ]
+    },
+    {
+      "title": "Senior Data Scientist",
+      "company": "Jaguar Land Rover India",
+      "dates": "August 2024 - April 2025",
+      "bullets": []
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Jaguar Land Rover India",
+      "dates": "July 2022 - August 2024",
+      "bullets": []
+    },
+    {
+      "title": "Machine Learning Engineer",
+      "company": "Jaguar Land Rover India",
+      "dates": "May 2021 - June 2022",
+      "bullets": []
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Samsung India",
+      "dates": "May 2020 - July 2020",
+      "bullets": []
+    }
+  ],
+  "projects": [],
+  "education": [
+    "Indian Institute of Technology (Indian School of Mines), Dhanbad - Bachelor of Technology - BTech, computer science and engineering",
+    "Indian Institute of Technology, Patna - Master of Technology - MTech, Data Science and AI"
+  ],
+  "certifications": [
+    "Microsoft Certified: Azure Data Fundamentals",
+    "GitHub for Data Scientists",
+    "Introduction to LangGraph",
+    "British Airways- Data Science Certification"
+  ]
+}
